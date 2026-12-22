@@ -16,6 +16,7 @@
     "@radix-ui/react-tabs": "^1.1.21",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
+    "@sentry/nextjs": "^11.28.0",
     "@types/big.js": "^7.0.0",
     "big.js": "^7.0.1",
     "class-variance-authority": "^0.7.1",
